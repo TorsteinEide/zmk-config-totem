@@ -51,8 +51,8 @@
         };
 
         layer-selection-layer {
-            bindings = <&tog 4>;
-            key-positions = <32 33 34 35 36 37>;
+            bindings = <&tog 6>;
+            key-positions = <32 33 34>;
         };
 
         backspace {
@@ -63,6 +63,11 @@
         cps {
             bindings = <&kp CAPSLOCK>;
             key-positions = <12 13>;
+        };
+
+        toggle-0-backup {
+            bindings = <&tog 0>;
+            key-positions = <37 36 35>;
         };
     };
 
@@ -105,10 +110,10 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-                &kp Q             &kp W  &kp E         &kp R                 &kp T              &kp Y          &kp U  &kp I      &kp O    &kp P
-                &mt LEFT_SHIFT A  &kp S  &kp D         &kp F                 &kp G              &kp H          &kp J  &kp K      &kp L    &mt LEFT_SHIFT SLASH
-&kp LEFT_SHIFT  &kp Z             &kp X  &kp C         &kp V                 &kp B              &kp N          &kp M  &kp COMMA  &kp DOT  &kp MINUS             &kp AT_SIGN
-                                         &kp LEFT_ALT  &mt LEFT_COMMAND TAB  &mt LCTRL SPACE    &kp BACKSPACE  &mo 1  &mo 3
+                &kp Q             &kp W  &kp E         &kp R                 &kp T              &kp Y      &kp U  &kp I      &kp O    &kp P
+                &mt LEFT_SHIFT A  &kp S  &kp D         &kp F                 &kp G              &kp H      &kp J  &kp K      &kp L    &mt LEFT_SHIFT SLASH
+&kp LEFT_SHIFT  &kp Z             &kp X  &kp C         &kp V                 &kp B              &kp N      &kp M  &kp COMMA  &kp DOT  &kp MINUS             &kp AT_SIGN
+                                         &kp LEFT_ALT  &mt LEFT_COMMAND TAB  &mt LCTRL SPACE    &kp SPACE  &mo 1  &mo 3
             >;
         };
 
